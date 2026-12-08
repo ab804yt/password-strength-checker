@@ -25,3 +25,4 @@ def check_password(password):
 
 password = input("Enter a password: ")
 print("Password strength:", check_password(password))
+input("\nPress Enter to exit...")
